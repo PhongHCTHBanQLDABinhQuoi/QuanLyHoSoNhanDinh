@@ -101183,14 +101183,14 @@ window.BASE_JOBS_MAP = {
   "1229KP19BQLDATRNXUNHNH": {
     "id": "3443596",
     "name": "1229/KP19/BQLDA Trần Xuân Hạnh",
-    "stageId": "119938",
+    "stageId": "119939",
     "stageName": "",
     "link": "https://workflow.base.vn/bql-du-an-binh-quoi-thanh-da?job=3443596"
   },
   "1230KP19BQLDATRNXUNHNH": {
     "id": "3443594",
     "name": "1230/KP19/BQLDA Trần Xuân Hạnh",
-    "stageId": "119938",
+    "stageId": "119939",
     "stageName": "",
     "link": "https://workflow.base.vn/bql-du-an-binh-quoi-thanh-da?job=3443594"
   },
@@ -101855,14 +101855,14 @@ window.BASE_JOBS_MAP = {
   "1176KP19BQLDALTHHUYNTRANG": {
     "id": "3424005",
     "name": "1176/KP19/BQLDA Lê Thị Huyền Trang",
-    "stageId": "119938",
+    "stageId": "119939",
     "stageName": "",
     "link": "https://workflow.base.vn/bql-du-an-binh-quoi-thanh-da?job=3424005"
   },
   "11KP19BQLDALTHTHUNGUYT": {
     "id": "3423989",
     "name": "11/KP19/BQLDA Lê Thị Thu Nguyệt",
-    "stageId": "119938",
+    "stageId": "119939",
     "stageName": "",
     "link": "https://workflow.base.vn/bql-du-an-binh-quoi-thanh-da?job=3423989"
   },
@@ -102261,14 +102261,14 @@ window.BASE_JOBS_MAP = {
   "1558KP19BQLDALAXUNHNH": {
     "id": "3420722",
     "name": "1558/KP19/BQLDA La Xuân Hạnh",
-    "stageId": "119938",
+    "stageId": "119939",
     "stageName": "",
     "link": "https://workflow.base.vn/bql-du-an-binh-quoi-thanh-da?job=3420722"
   },
   "1551KP19BQLDACCNGTHAKCABTRNHTHKIMNGN": {
     "id": "3420698",
     "name": "1551/KP19/BQLDA Các đồng thừa kế của Bà Trịnh Thị Kim Ngân",
-    "stageId": "119938",
+    "stageId": "119939",
     "stageName": "",
     "link": "https://workflow.base.vn/bql-du-an-binh-quoi-thanh-da?job=3420698"
   },
@@ -111830,7 +111830,7 @@ window.BASE_JOBS_MAP = {
   "137KP19BQLDATRNMINHHIU": {
     "id": "3216122",
     "name": "137/KP19/BQLDA Trần Minh Hiếu",
-    "stageId": "119938",
+    "stageId": "119939",
     "stageName": "",
     "link": "https://workflow.base.vn/bql-du-an-binh-quoi-thanh-da?job=3216122"
   },
@@ -114287,7 +114287,7 @@ window.BASE_JOBS_MAP = {
   "1069KP19BQLDALTHTHUHU": {
     "id": "3215650",
     "name": "1069/KP19/BQLDA Lê Thị Thu Huệ",
-    "stageId": "119938",
+    "stageId": "119939",
     "stageName": "",
     "link": "https://workflow.base.vn/bql-du-an-binh-quoi-thanh-da?job=3215650"
   },
@@ -118802,7 +118802,7 @@ window.BASE_JOBS_MAP = {
   "1017KP19BQLDAVQUANGTUN": {
     "id": "3214728",
     "name": "1017/KP19/BQLDA Vũ Quang Tuấn",
-    "stageId": "119938",
+    "stageId": "119939",
     "stageName": "",
     "link": "https://workflow.base.vn/bql-du-an-binh-quoi-thanh-da?job=3214728"
   },
