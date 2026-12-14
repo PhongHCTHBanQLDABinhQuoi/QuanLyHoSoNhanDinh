@@ -100741,6 +100741,7 @@ window.TABLE_VII_DATA_WEEKLY = [
   }
 ];
 window.BASE_WORKFLOW_COUNTS = {
+  "minhth": 71,
   "baohlq": 84,
   "hiennv": 71,
   "nghiadt": 75,
@@ -100755,7 +100756,6 @@ window.BASE_WORKFLOW_COUNTS = {
   "hainv": 57,
   "khanhptv": 78,
   "nhutnu": 65,
-  "minhth": 70,
   "quangpd": 92,
   "oanhdck": 65,
   "chaundm": 62,
@@ -100778,9 +100778,16 @@ window.BASE_WORKFLOW_COUNTS = {
   "nguyennnt": 63,
   "nganmnk": 60,
   "phuongll": 59,
-  "_total_jobs": 2582
+  "_total_jobs": 2583
 };
 window.BASE_JOBS_MAP = {
+  "TEST": {
+    "id": "3544432",
+    "name": "Test",
+    "stageId": "116743",
+    "stageName": "",
+    "link": "https://workflow.base.vn/bql-du-an-binh-quoi-thanh-da?job=3544432"
+  },
   "1615KP19BQLDACCNGTHAKBIVNTUNGNGUYNTHBNH": {
     "id": "3462384",
     "name": "1615/KP19/BQLDA Các đồng thừa kế Bùi Văn Tung - Nguyễn Thị Bảnh",
@@ -118857,6 +118864,7 @@ window.BASE_JOBS_MAP = {
   }
 };
 window.BASE_HRM_NAMES = {
+  "minhth": "minhth",
   "baohlq": "baohlq",
   "hiennv": "hiennv",
   "nghiadt": "nghiadt",
@@ -118871,7 +118879,6 @@ window.BASE_HRM_NAMES = {
   "hainv": "hainv",
   "khanhptv": "khanhptv",
   "nhutnu": "nhutnu",
-  "minhth": "minhth",
   "quangpd": "quangpd",
   "oanhdck": "oanhdck",
   "chaundm": "chaundm",
